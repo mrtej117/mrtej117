@@ -10,6 +10,7 @@
 <a href="https://x.com/Mrtej117"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-58a6ff?style=flat-square&logo=x&logoColor=white&labelColor=0d1117" alt="X / Twitter" /></a>
 <a href="mailto:mrtej117@gmail.com"><img src="https://img.shields.io/badge/Gmail-58a6ff?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Gmail" /></a>
 <a href="https://github.com/mrtej117/mrtej117/raw/main/assets/SaiTej_Resume.pdf?download=1"><img src="https://img.shields.io/badge/Download%20Resume-58a6ff?style=flat-square&logo=adobeacrobatreader&logoColor=white&labelColor=0d1117" alt="Download Resume" /></a>
+<a href="https://medium.com/@mrtej117"><img src="https://img.shields.io/badge/Medium-58a6ff?style=flat-square&logo=medium&logoColor=white&labelColor=0d1117" alt="Medium" /></a>
 
 </div>
 
