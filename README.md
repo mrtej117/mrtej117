@@ -22,7 +22,7 @@
 
 ### About
 
-- 🔭 Working on Computer Vision & Data Science
+- 🔭 Working on Computer Vision & Data Science.
 - 🌱 Currently exploring AI and Data Science
 - 🎓 Second-year B.Tech CSE (AI & ML) at Centurion University of Technology and Management, CGPA 8.67/10
 - 💼 AI & ML Intern at E&ICT Academy, IIT Guwahati (Remote), July 2026 – September 2026
